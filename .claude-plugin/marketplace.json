@@ -1,0 +1,16 @@
+{
+  "name": "nature-skills",
+  "owner": {
+    "name": "TDChouQ",
+    "url": "https://github.com/TDChouQ"
+  },
+  "description": "Claude plugin marketplace for Yuan1z0825/nature-skills (auto-synced fork).",
+  "plugins": [
+    {
+      "name": "nature-skills",
+      "source": "./",
+      "description": "Nature-standard research, literature, writing, review, data, citation and figure workflows.",
+      "category": "research"
+    }
+  ]
+}
