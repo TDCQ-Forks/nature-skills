@@ -73,7 +73,7 @@
       <a href="https://apiciyuan.top/">https://apiciyuan.top/</a>
     </td>
     <td align="center" width="32%">
-<img width="688" height="636" alt="image" src="https://github.com/user-attachments/assets/b3407cf1-fbb8-4468-87f7-f8c91d811446" />
+<img width="688" height="636" alt="image" src="assets/nature-ai-wecom-support.png" />
       扫码添加微信客服
   </tr>
 </table>
@@ -669,4 +669,4 @@ description: >-
 
 ## 8. Star 历史
 
-[![Star History Chart](assets/star-history-20261204T022744Z.svg)](https://star-history.com/#Yuan1z0825/nature-skills&Date)
+[![Star History Chart](assets/star-history-20261207T022955Z.svg)](https://star-history.com/#Yuan1z0825/nature-skills&Date)
